@@ -1,6 +1,6 @@
 # This is a sample Python script.
 
-# 123456 Press Shift+F10 to execute it or replace it with your code.
+# 1234567 Press Shift+F10 to execute it or replace it with your code.
 # Press Double Shift to search everywhere for classes, files, tool windows, actions, and settings.
 
 
